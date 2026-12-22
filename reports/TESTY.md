@@ -1,0 +1,21 @@
+# Testovací protokol (22.12.2026)
+
+- Aktuálny celý playlist index.m3u HTTP 200, 2 647 489 bajtov. Hlavička odkazuje na US guide.
+- Upstream iptv-org/epg: stiahnutý snapshot master, API GitHub v čase analýzy hlásilo commit 6fe6f2444bf5ad4950dd9128497187d09faa6e3b. Konfigurácia nasadenia je pripnutá na tento commit.
+- Rozsah: unikátne presné tvg-id s krajinou .sk/.cz, vrátane variantov @SD/@HD a regionálnych feedov. Nejde o počet funkčných streamov.
+- 64 SK a 89 CZ ID; presná zhoda v upstream konfiguráciách bez ohľadu na jazyk 24 SK + 46 CZ; 38 SK + 55 CZ kandidátov s preferovaným jazykom vrátane manuálnych väzieb a HD/SD aliasov. Celkovo 112 ID má najmenej jeden kandidát ľubovoľného jazyka; ostatné 41 nemá identifikovaný kandidát. Statické mapovanie nie je zárukou vysielaného programu.
+- Kontrola všetkých *.channels.xml; pri zdrojoch bez ID sa pridali výslovne kontrolované manuálne väzby vybraných zdrojov. Nevykonal sa fuzzy automatický matching. Niektoré neprepojené alebo nové zdroje môžu obsahovať ďalšie stanice.
+- CSV coverage.csv: každý z 153 identifikátorov. sources.csv: počty riadkov zhôd (nie unikátne stanice). candidates.json: kandidáti pre každé pokryté ID, vrátane neprioritných jazykov.
+- Node 24.24.0, npm 11.21.3; npm ci úspešné (1048 balíkov; varovania o zastaraných závislostiach, nie bezpečnostný audit).
+- Ručné živé HTTP vzorky pre 22.12.: webtv.sk Jednotka POST 200, 34 položiek; podľa textu vzorky slovenský popis. mujtvprogram.cz Jednotka 200, 29 položiek, slovenské popisy; ČT1 200, 36 položiek, české popisy; SMS ČT1 HTTP 200, HTML; horizon SK endpoint HTTP 200, 199 blokov entries, vrátane názvov Jednotky a ČT1. Detailné popisy Horizon neoverené. programtv.onet.pl a tv.blue.ch statická zhoda, bez živého testu.
+- Skutočný npm run grab -- --channels=... --days=3, 4 konfigurácie, 12 požiadaviek:
+  - webtv.sk Jednotka: 0/0/0, HTTP 403 (v tom istom prostredí pri priamom curl POST predtým 200). Príčinu nevieme spoľahlivo určiť; nezaručujeme, že grabber uspeje z GitHub runnera. Nepokúšať sa obchádzať blokovanie.
+  - mujtvprogram.cz Jednotka: 29/22/20 = 71 relácií.
+  - mujtvprogram.cz ČT1: 36/31/24 = 91 relácií.
+  - m.tv.sms.cz ČT1: 36/31/24 = 91 relácií.
+  - XML bolo parsovateľné, identifikátory presne Jednotka.sk@SD a CT1.cz@SD. Spoločný natívny grabber výstup mal 4 channel uzly (duplicity), 253 programme uzlov. Preto projekt spúšťa zdroje oddelene a zlučuje ich.
+  - Manuálne posúdenie vzoriek: názvy a popisy Jednotky z mujtvprogram.cz po slovensky, ČT1 po česky. Jazyk sa nedá deklarovať pre všetky budúce položky; lang je metadátový údaj, nie dôkaz. Heuristika kontroluje len niekoľko charakteristických slov.
+- Lokálne jednotkové testy: 3/3 úspešné (M3U ID/dedup, XMLTV merge/odfiltrovanie zjavne nesprávneho jazyka, gzip, časové pásma).
+- Nevykonané: celoplošný grab 153 ID, test na TV, reálne nasadenie GitHub Pages, overenie všetkých programových popisov. Verejná redistribúcia dát nie je potvrdená; balík neobsahuje stiahnuté popisy ani televízne streamy.
+- Dodatočný test merge nad skutočným smoke XML (roztriedeným podľa deklarovaného jazyka, natívny XML neidentifikuje zdroj každého programu): 2 channel ID, 150 programme po odfiltrovaní prekrývaní a časového okna; kontrola chronologických neprekrývajúcich sa intervalov úspešná. Tento test nedokazuje prioritu medzi konkrétnymi poskytovateľmi; tú overuje syntetický jednotkový test.
+- Prehľadaných 543 súborov *.channels.xml vrátane viacjazyčných konfigurácií; 42 SK a 70 CZ ID má kandidát bez ohľadu na jazyk. Počty kandidátov s preferovaným jazykom per source (SK/CZ, zdroje sa prekrývajú): mujtvprogram.cz 12/46, webtv.sk 38/0, m.tv.sms.cz 3/55, horizon.tv 14/21, programtv.onet.pl 0/2, tv.blue.ch 0/1.

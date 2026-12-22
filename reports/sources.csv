@@ -1,0 +1,77 @@
+﻿source,lang,kind,rows
+cgates.lt,lt,exact,1
+cgates.lt,lt,rows,36
+chaines-tv.orange.fr,fr,exact,1
+chaines-tv.orange.fr,fr,rows,386
+epg.iptvx.one,ru,HD/SD alias,1
+epg.iptvx.one,ru,exact,9
+epg.iptvx.one,ru,rows,3329
+horizon.tv,cs,exact,21
+horizon.tv,cs,rows,40
+horizon.tv,sk,HD/SD alias,3
+horizon.tv,sk,exact,28
+horizon.tv,sk,manual,4
+horizon.tv,sk,rows,74
+m.tv.sms.cz,cs,HD/SD alias,3
+m.tv.sms.cz,cs,exact,60
+m.tv.sms.cz,cs,manual,11
+m.tv.sms.cz,cs,rows,891
+m.tv.sms.cz,en,exact,1
+m.tv.sms.cz,en,rows,98
+m.tv.sms.cz,sk,exact,3
+m.tv.sms.cz,sk,rows,4
+magticom.ge,ru,HD/SD alias,1
+magticom.ge,ru,exact,2
+magticom.ge,ru,rows,66
+maxtvgo.mk,mk,exact,1
+maxtvgo.mk,mk,rows,106
+melita.com,en,HD/SD alias,1
+melita.com,en,exact,1
+melita.com,en,rows,94
+mujtvprogram.cz,cs,HD/SD alias,2
+mujtvprogram.cz,cs,exact,42
+mujtvprogram.cz,cs,manual,3
+mujtvprogram.cz,cs,rows,136
+mujtvprogram.cz,en,exact,1
+mujtvprogram.cz,en,rows,36
+mujtvprogram.cz,sk,HD/SD alias,1
+mujtvprogram.cz,sk,exact,10
+mujtvprogram.cz,sk,manual,1
+mujtvprogram.cz,sk,rows,30
+musor.tv,hu,HD/SD alias,1
+musor.tv,hu,exact,1
+musor.tv,hu,rows,163
+programetv.ro,ro,exact,1
+programetv.ro,ro,rows,306
+programtv.onet.pl,cs,exact,2
+programtv.onet.pl,cs,rows,3
+programtv.onet.pl,pl,HD/SD alias,1
+programtv.onet.pl,pl,exact,1
+programtv.onet.pl,pl,rows,472
+teliatv.ee,ru,exact,1
+teliatv.ee,ru,rows,114
+turksatkablo.com.tr,tr,HD/SD alias,1
+turksatkablo.com.tr,tr,exact,1
+turksatkablo.com.tr,tr,rows,177
+tv.blue.ch,cs,exact,1
+tv.blue.ch,cs,rows,2
+tv.blue.ch,de,HD/SD alias,1
+tv.blue.ch,de,exact,1
+tv.blue.ch,de,rows,417
+tv.blue.ch,sl,exact,1
+tv.blue.ch,sl,rows,1
+tv2go.t-2.net,sl,exact,1
+tv2go.t-2.net,sl,rows,342
+tvmusor.hu,hu,HD/SD alias,1
+tvmusor.hu,hu,exact,1
+tvmusor.hu,hu,rows,97
+tvplus.com.tr,tr,HD/SD alias,1
+tvplus.com.tr,tr,exact,1
+tvplus.com.tr,tr,rows,150
+tvprofil.com,hr,exact,1
+tvprofil.com,hr,rows,817
+webtv.sk,sk,manual,51
+webtv.sk,sk,rows,186
+ziggogo.tv,nl,HD/SD alias,1
+ziggogo.tv,nl,exact,1
+ziggogo.tv,nl,rows,116

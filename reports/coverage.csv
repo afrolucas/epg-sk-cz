@@ -1,0 +1,154 @@
+﻿tvg-id,name,preferred_lang,exact_any,preferred_candidate,all_candidates
+24.sk@SD,:24 (1080p),sk,True,True,mujtvprogram.cz:1016:sk:manual; webtv.sk:stv_3:sk:manual; m.tv.sms.cz:RTVS+24:sk:exact; horizon.tv:10193:sk:exact; tv.blue.ch:2059:sl:exact
+AnimalPlanet.cz@SD,Animal Planet (Czech Republic),cs,False,True,m.tv.sms.cz:Animal+Planet:cs:manual
+AntikInfoTV.sk@HD,Antik Info TV (1080p),sk,False,True,webtv.sk:infokanal_tango:sk:manual
+ArenaSport1.sk@SD,Arena Sport 1,sk,True,True,mujtvprogram.cz:344:sk:exact; webtv.sk:arena_sport_1:sk:manual; m.tv.sms.cz:Arena+Sport+1:sk:exact
+ArenaSport2.sk@SD,Arena Sport 2,sk,True,True,mujtvprogram.cz:379:sk:exact; webtv.sk:arena_sport_2:sk:manual; m.tv.sms.cz:Arena+Sport+2:sk:exact
+Ballcasterz.cz@SD,Ballcasterz,cs,False,False,
+BarrandovKrimi.cz@SD,Barrandov Krimi (1080p),cs,True,True,mujtvprogram.cz:455:cs:exact; m.tv.sms.cz:Barrandov+Krimi:cs:exact; horizon.tv:10033:sk:exact
+CNNPrimaNews.cz@SD,CNN Prima News (1080p),cs,True,True,mujtvprogram.cz:818:cs:exact; m.tv.sms.cz:CNN+Prima+News:cs:exact; horizon.tv:10026:sk:exact
+CT1.cz@SD,CT1,cs,True,True,mujtvprogram.cz:1:cs:exact; m.tv.sms.cz:%C8T1:cs:exact; horizon.tv:10018:cs:exact; programtv.onet.pl:ct-1-241:cs:exact; epg.iptvx.one:ct1-cz:ru:exact
+CT2.cz@SD,CT2,cs,True,True,mujtvprogram.cz:2:cs:exact; m.tv.sms.cz:%C8T2:cs:exact; horizon.tv:10019:cs:exact; programtv.onet.pl:ct-2-243:cs:exact; epg.iptvx.one:ct2-cz:ru:exact
+CT24.cz@SD,CT24 (1080p),cs,True,True,mujtvprogram.cz:24:cs:exact; m.tv.sms.cz:%C8T24:cs:exact; horizon.tv:10021:cs:exact; tv.blue.ch:1699:cs:exact; epg.iptvx.one:ct24-cz:ru:exact
+CTDecko.cz@SD,CT Decko (1080p),cs,True,True,mujtvprogram.cz:357:cs:exact; m.tv.sms.cz:%C8T+%3AD:cs:exact; horizon.tv:10020:sk:manual
+CTSport.cz@SD,CT Sport (720p),cs,True,True,mujtvprogram.cz:18:cs:exact; m.tv.sms.cz:%C8T4+Sport:cs:exact; horizon.tv:10082:cs:exact
+CanalPlusSport2SK.sk@SD,Canal+ Sport 2 SK,sk,False,False,
+CanalPlusSport3SK.sk@SD,Canal+ Sport 3 SK,sk,False,False,
+CanalPlusSport4SK.sk@SD,Canal+ Sport 4 SK,sk,False,False,
+CanalPlusSport5SK.sk@SD,Canal+ Sport 5 SK,sk,False,False,
+CanalPlusSport6SK.sk@SD,Canal+ Sport 6 SK,sk,False,False,
+CanalPlusSport7SK.sk@SD,Canal+ Sport 7 SK,sk,False,False,
+CanalPlusSport8SK.sk@SD,Canal+ Sport 8 SK,sk,False,False,
+CanalPlusSportSK.sk@SD,Canal+ Sport SK,sk,False,False,
+Cinemax.cz@Czechia,Cinemax (Czech Republic),cs,False,False,webtv.sk:cinemax:sk:manual
+Cinemax.cz@Romania,Cinemax (Czech Republic) Romania (576i),cs,False,False,
+Cinemax2.cz@Czechia,Cinemax 2,cs,False,False,webtv.sk:cinemax_2:sk:manual
+Cinemax2.cz@Romania,Cinemax 2 Romania (576i),cs,False,False,
+CurrentTimeTV.cz@SD,Current Time TV (1080p),cs,True,False,horizon.tv:10194:sk:exact; magticom.ge:280:ru:exact; cgates.lt:nastojashcheje-vremya:lt:exact; teliatv.ee:ru#1348:ru:exact
+DVTVExtra.cz@SD,DVTV Extra,cs,False,True,mujtvprogram.cz:1133:cs:manual; m.tv.sms.cz:DVTV+Extra:cs:manual
+DiscoveryChannel.cz@SD,Discovery Channel (Czech Republic),cs,False,True,m.tv.sms.cz:Discovery+Channel:cs:manual
+DisneyChannel.cz@SD,Disney Channel (Czech Republic),cs,True,True,mujtvprogram.cz:31:cs:exact; m.tv.sms.cz:Disney+Channel:cs:exact; horizon.tv:10086:sk:exact
+DisneyJunior.cz@SD,Disney Junior (Czech Republic),cs,True,False,mujtvprogram.cz:355:en:exact; webtv.sk:disney_junior:sk:manual; m.tv.sms.cz:Disney+Junior:en:exact
+Dvojka.sk@SD,Dvojka,sk,True,True,mujtvprogram.cz:180:sk:exact; webtv.sk:stv_2:sk:manual; horizon.tv:10002:sk:exact; m.tv.sms.cz:STV2:cs:exact
+ElektrikaTV.cz@SD,Elektrika TV (1080p),cs,False,False,
+Eurosport4KCzechia.cz@UHD,Eurosport 4K Czechia,cs,False,False,
+FilmPlus.cz@SD,Film+ (Czech Republic),cs,True,True,mujtvprogram.cz:63:cs:exact; m.tv.sms.cz:Film%2B:cs:exact; horizon.tv:10043:sk:exact
+FoodNetwork.cz@SD,Food Network (Czech Republic),cs,False,False,webtv.sk:food_network:sk:manual
+GolfChannel.cz@SD,Golf Channel (Czech Republic),cs,False,False,webtv.sk:golf_channel:sk:manual; horizon.tv:10078:sk:manual
+HAHATV.sk@SD,HAHA TV,sk,True,True,webtv.sk:coronavirus_info_tv:sk:manual; m.tv.sms.cz:HaHa+TV:cs:exact
+HBO.cz@SD,HBO (Czech Republic),cs,False,False,webtv.sk:hbo:sk:manual
+HBO2.cz@SD,HBO 2 (Czech Republic),cs,False,False,webtv.sk:hbo_2:sk:manual
+HBO3.cz@SD,HBO 3 (Czech Republic),cs,False,False,webtv.sk:hbo_3:sk:manual
+HGTV.cz@SD,HGTV (Czech Republic),cs,False,False,webtv.sk:hgtv:sk:manual
+History.cz@SD,History (Czech Republic),cs,True,True,mujtvprogram.cz:125:cs:exact; m.tv.sms.cz:History+Channel:cs:exact; horizon.tv:10057:cs:exact
+History2.cz@SD,History2,cs,False,False,webtv.sk:history_2:sk:manual
+InvestigationDiscovery.cz@SD,Investigation Discovery (Czech Republic),cs,False,False,horizon.tv:10055:sk:manual
+JC1.cz@SD,JC1 (1080p),cs,False,False,
+Jednotka.sk@SD,Jednotka,sk,True,True,mujtvprogram.cz:181:sk:exact; webtv.sk:stv_1:sk:manual; horizon.tv:10001:sk:exact; m.tv.sms.cz:STV1:cs:exact
+Jihoceskatelevize.cz@SD,Jihoceska televize (1080p),cs,False,False,
+KVIFFTV.cz@SD,KVIFF TV,cs,False,False,
+KechnecTV.sk@SD,Kechnec TV,sk,False,False,
+KinoBarrandov.cz@SD,Kino Barrandov,cs,True,True,mujtvprogram.cz:454:cs:exact; m.tv.sms.cz:Kino+Barrandov:cs:exact; horizon.tv:10034:sk:exact
+LifeTv.sk@SD,LifeTv (1080p),sk,False,True,webtv.sk:life_tv:sk:manual
+MTR.sk@SD,MTR (1080p),sk,False,False,
+MarkizaPlus1.sk@SD,Markiza +1,sk,False,True,webtv.sk:markiza_plus_jedna:sk:manual
+MarkizaTNLive.sk@SD,Markiza TN Live,sk,False,False,
+MinimaxCEE.cz@SD,Minimax CEE (576p),cs,True,True,mujtvprogram.cz:32:cs:exact; m.tv.sms.cz:Minimax:cs:exact; horizon.tv:10085:sk:exact; tv2go.t-2.net:1000262:sl:exact; maxtvgo.mk:43:mk:exact; tvprofil.com:ba/tvprogram#minimax:hr:exact; programetv.ro:minimax:ro:exact
+MnauTV.cz@SD,Mnau TV (1080p),cs,True,True,mujtvprogram.cz:568:cs:exact; m.tv.sms.cz:M%F2au+TV:cs:exact; horizon.tv:10037:sk:exact
+MusicBoxClassic.cz@SD,Music Box Classic,cs,False,False,
+MusicBoxDance.cz@SD,Music Box Dance,cs,False,False,
+MusicBoxHits.cz@SD,Music Box Hits,cs,False,False,
+MusicBoxSexy.cz@SD,Music Box Sexy,cs,False,False,
+NZTV.sk@SD,NZTV,sk,False,False,
+NationalGeographic.cz@SD,National Geographic (Czech Republic),cs,True,True,mujtvprogram.cz:21:cs:exact; mujtvprogram.cz:214:cs:manual; m.tv.sms.cz:National+Geographic+HD:cs:exact; horizon.tv:10058:cs:exact
+NationalGeographicWild.cz@SD,National Geographic Wild (Czech Republic),cs,True,True,mujtvprogram.cz:82:cs:exact; m.tv.sms.cz:National+Geographic+Wild:cs:exact; horizon.tv:10059:cs:exact
+NickJr.cz@SD,Nick Jr. (Czech Republic),cs,True,True,mujtvprogram.cz:622:cs:exact; m.tv.sms.cz:Nick+Jr.:cs:exact; horizon.tv:10089:sk:exact
+Nickelodeon.cz@SD,Nickelodeon (Czech Republic),cs,True,True,mujtvprogram.cz:624:cs:exact; m.tv.sms.cz:Nickelodeon:cs:exact; horizon.tv:10088:sk:exact
+Nicktoons.cz@SD,Nicktoons (Czech Republic),cs,True,True,mujtvprogram.cz:759:cs:exact; m.tv.sms.cz:Nicktoons:cs:exact; horizon.tv:10090:cs:exact
+Ocko.cz@SD,Ocko (540p),cs,True,True,mujtvprogram.cz:19:cs:exact; m.tv.sms.cz:%D3%E8ko:cs:exact; epg.iptvx.one:ocko-cz:ru:exact
+OckoBlack.cz@SD,Ocko Black,cs,True,True,mujtvprogram.cz:727:cs:exact; m.tv.sms.cz:%D3%E8ko+Black:cs:exact; epg.iptvx.one:ocko-black-cz:ru:exact
+OckoExpres.cz@SD,Ocko Expres (540p),cs,True,True,mujtvprogram.cz:371:cs:exact; m.tv.sms.cz:%D3%E8ko+Expres:cs:exact; epg.iptvx.one:ocko-expres-cz:ru:exact
+OckoGold.cz@SD,Ocko Gold (540p),cs,False,False,
+OckoStar.cz@SD,Ocko Star,cs,True,True,mujtvprogram.cz:352:cs:exact; m.tv.sms.cz:%D3%E8ko+Star:cs:exact; epg.iptvx.one:ocko-star-cz:ru:exact
+PlzenTV.cz@SD,Plzen TV (1080p),cs,False,False,
+PolarTV.cz@SD,Polar TV (Czech Republic) (1080p),cs,False,False,webtv.sk:polar:sk:manual
+Prima.cz@SD,Prima (Czech Republic) (1080p),cs,True,True,mujtvprogram.cz:4:cs:exact; m.tv.sms.cz:Prima:cs:exact
+PrimaCool.cz@SD,Prima Cool,cs,True,True,mujtvprogram.cz:92:cs:exact; m.tv.sms.cz:Prima+Cool:cs:exact; horizon.tv:10029:cs:exact
+PrimaCoolSK.sk@SD,Prima Cool SK (1080p),sk,False,True,webtv.sk:prima_cool_sk:sk:manual
+PrimaKrimi.cz@SD,Prima Krimi,cs,True,True,mujtvprogram.cz:608:cs:exact; m.tv.sms.cz:Prima+Krimi:cs:exact; horizon.tv:10027:cs:exact
+PrimaKrimiSK.sk@HD,Prima Krimi SK,sk,False,True,webtv.sk:prima_krimi_sk:sk:manual
+PrimaLove.cz@SD,Prima Love,cs,True,True,mujtvprogram.cz:226:cs:exact; m.tv.sms.cz:Prima+LOVE:cs:exact; horizon.tv:10030:cs:exact
+PrimaMax.cz@SD,Prima Max,cs,True,True,mujtvprogram.cz:474:cs:exact; m.tv.sms.cz:Prima+MAX:cs:exact; horizon.tv:10028:cs:exact
+PrimaSK.sk@HD,Prima SK,sk,False,True,webtv.sk:prima_plus_hd:sk:manual
+PrimaShow.cz@SD,Prima Show (1080p),cs,True,True,mujtvprogram.cz:923:cs:exact; m.tv.sms.cz:Prima+Show:cs:exact
+PrimaSportCzechia.cz@SD,Prima Sport Czechia,cs,False,False,
+PrimaStar.cz@SD,Prima Star (1080p),cs,True,True,mujtvprogram.cz:897:cs:exact; m.tv.sms.cz:Prima+Star:cs:exact
+PrimaZoom.cz@SD,Prima Zoom (1080p),cs,True,True,mujtvprogram.cz:333:cs:exact; m.tv.sms.cz:Prima+ZOOM:cs:exact; horizon.tv:10031:cs:exact
+PrimaloveSK.sk@SD,Prima love SK (1080p),sk,False,True,webtv.sk:prima_love_sk:sk:manual
+RTMPlus.cz@SD,RTM+ (720p) [Not 24/7],cs,False,True,m.tv.sms.cz:RTM+plus+Liberecko:cs:manual
+RegioTV.sk@SD,Regio TV (406p),sk,False,True,webtv.sk:regio_tv:sk:manual
+RetroMusicTV.cz@SD,Retro Music TV (360p),cs,True,True,mujtvprogram.cz:206:cs:exact; m.tv.sms.cz:Retro+Music:cs:exact; horizon.tv:10098:cs:exact
+Senzi.sk@SD,Senzi (720p),sk,True,True,mujtvprogram.cz:364:sk:exact; webtv.sk:senzi:sk:manual; horizon.tv:10016:sk:exact; m.tv.sms.cz:SENZI:cs:exact
+SlagerMuzika.cz@SD,Slager Muzika,cs,True,True,m.tv.sms.cz:%8Al%E1gr+Muzika:cs:exact; horizon.tv:10102:sk:exact
+SlagerOriginal.cz@SD,Slager Original,cs,True,True,m.tv.sms.cz:%8Al%E1gr+Origin%E1l:cs:exact; horizon.tv:10101:sk:exact
+Spektrum.cz@SD,Spektrum (Czech Republic),cs,True,True,mujtvprogram.cz:10:cs:exact; m.tv.sms.cz:Spektrum:cs:exact; horizon.tv:10060:sk:exact
+SpektrumHome.cz@SD,Spektrum Home (Czech Republic),cs,True,True,mujtvprogram.cz:30:cs:exact; m.tv.sms.cz:Spektrum+Home:cs:exact
+Sport.sk@SD,Sport (Slovakia) (1080p),sk,True,True,mujtvprogram.cz:928:sk:exact; webtv.sk:stv_sport:sk:manual; horizon.tv:10186:sk:exact; m.tv.sms.cz:RTVS+%8Aport:cs:exact
+Sport1.cz@HD,Sport1 (Czech Republic) HD,cs,False,True,mujtvprogram.cz:61:cs:HD/SD alias; m.tv.sms.cz:Sport1:cs:HD/SD alias; horizon.tv:10074:sk:HD/SD alias
+Sport1.cz@SD,Sport1 (Czech Republic),cs,True,True,mujtvprogram.cz:61:cs:exact; m.tv.sms.cz:Sport1:cs:exact; horizon.tv:10074:sk:exact
+Sport1.sk@HD,Sport 1 (Slovakia),sk,False,True,webtv.sk:sport_1:sk:manual
+Sport2.cz@HD,Sport2 HD,cs,False,True,mujtvprogram.cz:93:cs:HD/SD alias; m.tv.sms.cz:Sport2:cs:HD/SD alias; horizon.tv:10075:sk:HD/SD alias
+Sport2.cz@SD,Sport2,cs,True,True,mujtvprogram.cz:93:cs:exact; m.tv.sms.cz:Sport2:cs:exact; horizon.tv:10075:sk:exact
+Sport2.sk@HD,Sport 2 (Slovakia),sk,False,True,webtv.sk:sport_2:sk:manual
+SportyTV.cz@SD,Sporty TV,cs,False,True,m.tv.sms.cz:Sporty+TV:cs:manual
+TA3.sk@SD,TA3,sk,True,True,mujtvprogram.cz:192:sk:exact; webtv.sk:ta_3:sk:manual; horizon.tv:10012:sk:exact; m.tv.sms.cz:TA3:cs:exact
+TLC.cz@SD,TLC (Czech Republic),cs,False,False,webtv.sk:tlc:sk:manual; horizon.tv:10062:sk:manual
+TV8.sk@SD,TV8 (Slovakia) (576p),sk,True,True,mujtvprogram.cz:268:sk:exact; webtv.sk:tv_8:sk:manual; horizon.tv:10015:sk:exact
+TV9.sk@SD,TV9 (Slovakia),sk,False,True,webtv.sk:tv9:sk:manual
+TVBarrandov.cz@SD,TV Barrandov,cs,True,True,mujtvprogram.cz:89:cs:exact; m.tv.sms.cz:Barrandov:cs:exact; horizon.tv:10032:cs:exact
+TVBrezova.sk@SD,TV Brezova (540p),sk,False,False,
+TVBrno1.cz@SD,TV Brno 1 (1080p),cs,False,True,m.tv.sms.cz:TV+Brno+1:cs:manual
+TVCentral.sk@SD,TV Central (540p),sk,True,False,m.tv.sms.cz:CETV:cs:exact
+TVDK.sk@SD,TV DK (486p) [Not 24/7],sk,True,False,m.tv.sms.cz:Telev%EDzia+Doln%FD+Kub%EDn:cs:exact
+TVLiptov.sk@SD,TV Liptov (1080p),sk,False,False,
+TVLocAll.sk@SD,TV LocAll (406p),sk,False,True,webtv.sk:locall:sk:manual
+TVLux.sk@SD,TV Lux (Slovakia) (720p) [Not 24/7],sk,True,True,mujtvprogram.cz:304:sk:exact; webtv.sk:lux:sk:manual; horizon.tv:10013:sk:exact; m.tv.sms.cz:Lux:cs:exact
+TVMistral.sk@SD,TV Mistral,sk,False,True,webtv.sk:mistral:sk:manual
+TVMyjava.sk@SD,TV Myjava (540p),sk,False,False,
+TVNRSR.sk@SD,TV NRSR (720p) [Not 24/7],sk,False,True,webtv.sk:nrsr_tv:sk:manual
+TVNitricka.sk@SD,TV Nitricka,sk,False,True,webtv.sk:tv_nitricka:sk:manual
+TVNoe.cz@SD,TV Noe (720p) [Geo-blocked],cs,True,True,mujtvprogram.cz:75:cs:exact; m.tv.sms.cz:Noe:cs:exact; horizon.tv:10035:cs:exact
+TVNoePlus.cz@SD,TV Noe+ (720p) [Geo-blocked],cs,False,False,
+TVPanorama.sk@SD,TV Panorama (1080p),sk,True,True,webtv.sk:tv_panorama:sk:manual; chaines-tv.orange.fr:90528:fr:exact
+TVPaprika.cz@SD,TV Paprika (Czech Republic),cs,True,True,mujtvprogram.cz:29:cs:exact; m.tv.sms.cz:Paprika:cs:exact; horizon.tv:10063:cs:exact
+TVPoprad.sk@SD,TV Poprad (1080p) [Not 24/7],sk,False,True,webtv.sk:tv_poprad:sk:manual
+TVPovazie.sk@SD,TV Povazie (1080p),sk,True,True,webtv.sk:tv_povazie:sk:manual; m.tv.sms.cz:TV+Pova%9Eie:cs:exact
+TVRaj.sk@SD,TV Raj (720p) [Not 24/7],sk,True,True,webtv.sk:tv_raj:sk:manual; horizon.tv:10038:sk:exact; m.tv.sms.cz:TV+RAJ:cs:exact
+TVRomana.sk@SD,TV Romana (720p),sk,True,True,webtv.sk:tv_romana:sk:manual; horizon.tv:10184:sk:exact; m.tv.sms.cz:Romana:cs:exact
+TVRuzinov.sk@SD,TV Ruzinov (1080p) [Not 24/7],sk,True,True,webtv.sk:tv_ruzinov:sk:manual; horizon.tv:10039:sk:exact
+TVSen.sk@SD,TV Sen (540p),sk,False,True,webtv.sk:tv_sen:sk:manual
+TVSeverka.sk@SD,TV Severka (576p) [Not 24/7],sk,True,False,m.tv.sms.cz:Severka:cs:exact
+TVSkalica.sk@SD,TV Skalica (540p),sk,False,False,
+TVStaraTura.sk@SD,TV Stara Tura (540p),sk,False,False,
+TVT.sk@SD,TVT (Slovakia) (486p),sk,False,False,m.tv.sms.cz:TVT:cs:manual
+TVVega.sk@SD,TV Vega (576p) [Not 24/7],sk,True,True,webtv.sk:tv_vega:sk:manual; m.tv.sms.cz:Vega:cs:exact
+TVVita.sk@SD,TV Vita,sk,False,False,
+TelevizePrerov.cz@SD,Televize Prerov (1080p) [Geo-blocked],cs,False,False,
+TelevizeSeznam.cz@SD,Televize Seznam (1080p),cs,True,True,mujtvprogram.cz:606:cs:exact; m.tv.sms.cz:Seznam.cz+TV:cs:exact; horizon.tv:10025:cs:exact
+TeleviziaMocenok.sk@SD,Televizia Mocenok (720p),sk,False,False,
+TravelChannel.cz@SD,Travel Channel (Czech Republic),cs,False,False,webtv.sk:travel_channel_hd:sk:manual
+TurboTV.sk@SD,Turbo TV (1080p),sk,True,True,webtv.sk:turbo_tv:sk:manual; horizon.tv:10195:sk:exact; m.tv.sms.cz:Turbo+TV:cs:exact
+UTV.cz@SD,UTV (Czech Republic) (1080p),cs,False,True,m.tv.sms.cz:UTV:cs:manual
+UpNetwork.cz@SD,Up Network,cs,False,False,
+VIATV.sk@SD,VIA TV,sk,False,False,
+VIOTV.sk@SD,VIO TV (480p),sk,False,False,
+ViasatExplore.cz@SD,Viasat Explore (Czech Republic),cs,True,True,mujtvprogram.cz:13:cs:exact; m.tv.sms.cz:Viasat+Explore:cs:manual; horizon.tv:10065:cs:exact
+ViasatHistory.cz@SD,Viasat History (Czech Republic),cs,True,True,mujtvprogram.cz:14:cs:exact; m.tv.sms.cz:Viasat+History:cs:exact; horizon.tv:10066:cs:exact
+ViasatNature.cz@SD,Viasat Nature (Czech Republic),cs,True,True,mujtvprogram.cz:207:cs:exact; m.tv.sms.cz:Viasat+Nature:cs:exact; horizon.tv:10067:cs:exact
+VychodoceskaTV.cz@SD,Vychodoceska TV (1080p),cs,False,False,
+WarnerTV.cz@SD,Warner TV (Czech Republic),cs,False,True,mujtvprogram.cz:1089:cs:manual; m.tv.sms.cz:Warner+TV:cs:manual
+YachtingTV.cz@SD,Yachting TV (1080p),cs,False,True,m.tv.sms.cz:Yachting+TV:cs:manual
+ZapadoslovenskaTV.sk@SD,Zapadoslovenska TV,sk,False,False,
+ducktv.sk@HD,ducktv HD,sk,True,True,mujtvprogram.cz:109:sk:HD/SD alias; webtv.sk:duck_tv:sk:manual; horizon.tv:10084:sk:HD/SD alias; m.tv.sms.cz:ducktv:cs:HD/SD alias; programtv.onet.pl:ducktv-94:pl:HD/SD alias; tv.blue.ch:1626:de:HD/SD alias; ziggogo.tv:NL_000215_020005:nl:exact; tvmusor.hu:156:hu:HD/SD alias; turksatkablo.com.tr:1610:tr:HD/SD alias; magticom.ge:251:ru:HD/SD alias; tvplus.com.tr:37:tr:HD/SD alias; musor.tv:DUCKTV:hu:HD/SD alias; melita.com:aeb3011d-9106-4621-b5e8-693dec45f33e:en:HD/SD alias; epg.iptvx.one:ducktv:ru:HD/SD alias
+ducktv.sk@SD,ducktv (720p),sk,True,True,mujtvprogram.cz:109:sk:exact; webtv.sk:duck_tv:sk:manual; horizon.tv:10084:sk:exact; m.tv.sms.cz:ducktv:cs:exact; programtv.onet.pl:ducktv-94:pl:exact; tv.blue.ch:1626:de:exact; tvmusor.hu:156:hu:exact; turksatkablo.com.tr:1610:tr:exact; magticom.ge:251:ru:exact; tvplus.com.tr:37:tr:exact; musor.tv:DUCKTV:hu:exact; melita.com:aeb3011d-9106-4621-b5e8-693dec45f33e:en:exact; epg.iptvx.one:ducktv:ru:exact; ziggogo.tv:NL_000215_020005:nl:HD/SD alias
+ducktvPLUS.sk@SD,ducktv PLUS,sk,True,True,webtv.sk:duck_tv_plus:sk:manual; m.tv.sms.cz:ducktv+plus:cs:exact; epg.iptvx.one:ducktv-plus:ru:exact

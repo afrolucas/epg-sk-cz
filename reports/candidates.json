@@ -1,0 +1,2506 @@
+{
+  "CurrentTimeTV.cz@SD": [
+    {
+      "site": "horizon.tv",
+      "site_id": "10194",
+      "lang": "sk",
+      "xmltv_id": "CurrentTimeTV.cz@SD",
+      "name": "Current Time HD",
+      "match": "exact"
+    },
+    {
+      "site": "magticom.ge",
+      "site_id": "280",
+      "lang": "ru",
+      "xmltv_id": "CurrentTimeTV.cz@SD",
+      "name": "Настоящее Время",
+      "match": "exact"
+    },
+    {
+      "site": "cgates.lt",
+      "site_id": "nastojashcheje-vremya",
+      "lang": "lt",
+      "xmltv_id": "CurrentTimeTV.cz@SD",
+      "name": "Nastojashcheje Vremya",
+      "match": "exact"
+    },
+    {
+      "site": "teliatv.ee",
+      "site_id": "ru#1348",
+      "lang": "ru",
+      "xmltv_id": "CurrentTimeTV.cz@SD",
+      "name": "Настоящее время",
+      "match": "exact"
+    }
+  ],
+  "TVPanorama.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "tv_panorama",
+      "lang": "sk",
+      "xmltv_id": "TVPanorama.sk@SD",
+      "name": "TV Panoráma",
+      "match": "manual"
+    },
+    {
+      "site": "chaines-tv.orange.fr",
+      "site_id": "90528",
+      "lang": "fr",
+      "xmltv_id": "TVPanorama.sk@SD",
+      "name": "PANORAMA DRAMA",
+      "match": "exact"
+    }
+  ],
+  "CT1.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "1",
+      "lang": "cs",
+      "xmltv_id": "CT1.cz@SD",
+      "name": "ČT1",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "%C8T1",
+      "lang": "cs",
+      "xmltv_id": "CT1.cz@SD",
+      "name": "T1",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10018",
+      "lang": "cs",
+      "xmltv_id": "CT1.cz@SD",
+      "name": "CT 1 HD",
+      "match": "exact"
+    },
+    {
+      "site": "programtv.onet.pl",
+      "site_id": "ct-1-241",
+      "lang": "cs",
+      "xmltv_id": "CT1.cz@SD",
+      "name": "CT 1",
+      "match": "exact"
+    },
+    {
+      "site": "epg.iptvx.one",
+      "site_id": "ct1-cz",
+      "lang": "ru",
+      "xmltv_id": "CT1.cz@SD",
+      "name": "ČT1",
+      "match": "exact"
+    }
+  ],
+  "CT2.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "2",
+      "lang": "cs",
+      "xmltv_id": "CT2.cz@SD",
+      "name": "ČT2",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "%C8T2",
+      "lang": "cs",
+      "xmltv_id": "CT2.cz@SD",
+      "name": "T2",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10019",
+      "lang": "cs",
+      "xmltv_id": "CT2.cz@SD",
+      "name": "CT 2 HD",
+      "match": "exact"
+    },
+    {
+      "site": "programtv.onet.pl",
+      "site_id": "ct-2-243",
+      "lang": "cs",
+      "xmltv_id": "CT2.cz@SD",
+      "name": "CT 2",
+      "match": "exact"
+    },
+    {
+      "site": "epg.iptvx.one",
+      "site_id": "ct2-cz",
+      "lang": "ru",
+      "xmltv_id": "CT2.cz@SD",
+      "name": "ČT2",
+      "match": "exact"
+    }
+  ],
+  "CT24.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "24",
+      "lang": "cs",
+      "xmltv_id": "CT24.cz@SD",
+      "name": "ČT24",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "%C8T24",
+      "lang": "cs",
+      "xmltv_id": "CT24.cz@SD",
+      "name": "T24",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10021",
+      "lang": "cs",
+      "xmltv_id": "CT24.cz@SD",
+      "name": "CT 24 HD",
+      "match": "exact"
+    },
+    {
+      "site": "tv.blue.ch",
+      "site_id": "1699",
+      "lang": "cs",
+      "xmltv_id": "CT24.cz@SD",
+      "name": "CT24",
+      "match": "exact"
+    },
+    {
+      "site": "epg.iptvx.one",
+      "site_id": "ct24-cz",
+      "lang": "ru",
+      "xmltv_id": "CT24.cz@SD",
+      "name": "ČT24",
+      "match": "exact"
+    }
+  ],
+  "ducktv.sk@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "109",
+      "lang": "sk",
+      "xmltv_id": "ducktv.sk@SD",
+      "name": "ducktv",
+      "match": "exact"
+    },
+    {
+      "site": "webtv.sk",
+      "site_id": "duck_tv",
+      "lang": "sk",
+      "xmltv_id": "ducktv.sk@SD",
+      "name": "Duck TV",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10084",
+      "lang": "sk",
+      "xmltv_id": "ducktv.sk@SD",
+      "name": "ducktv HD",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "ducktv",
+      "lang": "cs",
+      "xmltv_id": "ducktv.sk@SD",
+      "name": "ducktv",
+      "match": "exact"
+    },
+    {
+      "site": "programtv.onet.pl",
+      "site_id": "ducktv-94",
+      "lang": "pl",
+      "xmltv_id": "ducktv.sk@SD",
+      "name": "ducktv",
+      "match": "exact"
+    },
+    {
+      "site": "tv.blue.ch",
+      "site_id": "1626",
+      "lang": "de",
+      "xmltv_id": "ducktv.sk@SD",
+      "name": "ducktv",
+      "match": "exact"
+    },
+    {
+      "site": "tvmusor.hu",
+      "site_id": "156",
+      "lang": "hu",
+      "xmltv_id": "ducktv.sk@SD",
+      "name": "Duck TV",
+      "match": "exact"
+    },
+    {
+      "site": "turksatkablo.com.tr",
+      "site_id": "1610",
+      "lang": "tr",
+      "xmltv_id": "ducktv.sk@SD",
+      "name": "Duck TV",
+      "match": "exact"
+    },
+    {
+      "site": "magticom.ge",
+      "site_id": "251",
+      "lang": "ru",
+      "xmltv_id": "ducktv.sk@SD",
+      "name": "СТС Kids",
+      "match": "exact"
+    },
+    {
+      "site": "tvplus.com.tr",
+      "site_id": "37",
+      "lang": "tr",
+      "xmltv_id": "ducktv.sk@SD",
+      "name": "DUCK TV",
+      "match": "exact"
+    },
+    {
+      "site": "musor.tv",
+      "site_id": "DUCKTV",
+      "lang": "hu",
+      "xmltv_id": "ducktv.sk@SD",
+      "name": "Duck TV",
+      "match": "exact"
+    },
+    {
+      "site": "melita.com",
+      "site_id": "aeb3011d-9106-4621-b5e8-693dec45f33e",
+      "lang": "en",
+      "xmltv_id": "ducktv.sk@SD",
+      "name": "Duck TV",
+      "match": "exact"
+    },
+    {
+      "site": "epg.iptvx.one",
+      "site_id": "ducktv",
+      "lang": "ru",
+      "xmltv_id": "ducktv.sk@SD",
+      "name": "ducktv",
+      "match": "exact"
+    },
+    {
+      "site": "ziggogo.tv",
+      "site_id": "NL_000215_020005",
+      "lang": "nl",
+      "xmltv_id": "ducktv.sk@SD",
+      "name": "ducktv",
+      "match": "HD/SD alias"
+    }
+  ],
+  "ducktv.sk@HD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "109",
+      "lang": "sk",
+      "xmltv_id": "ducktv.sk@HD",
+      "name": "ducktv",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "webtv.sk",
+      "site_id": "duck_tv",
+      "lang": "sk",
+      "xmltv_id": "ducktv.sk@HD",
+      "name": "Duck TV",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10084",
+      "lang": "sk",
+      "xmltv_id": "ducktv.sk@HD",
+      "name": "ducktv HD",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "ducktv",
+      "lang": "cs",
+      "xmltv_id": "ducktv.sk@HD",
+      "name": "ducktv",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "programtv.onet.pl",
+      "site_id": "ducktv-94",
+      "lang": "pl",
+      "xmltv_id": "ducktv.sk@HD",
+      "name": "ducktv",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "tv.blue.ch",
+      "site_id": "1626",
+      "lang": "de",
+      "xmltv_id": "ducktv.sk@HD",
+      "name": "ducktv",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "ziggogo.tv",
+      "site_id": "NL_000215_020005",
+      "lang": "nl",
+      "xmltv_id": "ducktv.sk@HD",
+      "name": "ducktv",
+      "match": "exact"
+    },
+    {
+      "site": "tvmusor.hu",
+      "site_id": "156",
+      "lang": "hu",
+      "xmltv_id": "ducktv.sk@HD",
+      "name": "Duck TV",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "turksatkablo.com.tr",
+      "site_id": "1610",
+      "lang": "tr",
+      "xmltv_id": "ducktv.sk@HD",
+      "name": "Duck TV",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "magticom.ge",
+      "site_id": "251",
+      "lang": "ru",
+      "xmltv_id": "ducktv.sk@HD",
+      "name": "СТС Kids",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "tvplus.com.tr",
+      "site_id": "37",
+      "lang": "tr",
+      "xmltv_id": "ducktv.sk@HD",
+      "name": "DUCK TV",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "musor.tv",
+      "site_id": "DUCKTV",
+      "lang": "hu",
+      "xmltv_id": "ducktv.sk@HD",
+      "name": "Duck TV",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "melita.com",
+      "site_id": "aeb3011d-9106-4621-b5e8-693dec45f33e",
+      "lang": "en",
+      "xmltv_id": "ducktv.sk@HD",
+      "name": "Duck TV",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "epg.iptvx.one",
+      "site_id": "ducktv",
+      "lang": "ru",
+      "xmltv_id": "ducktv.sk@HD",
+      "name": "ducktv",
+      "match": "HD/SD alias"
+    }
+  ],
+  "ducktvPLUS.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "duck_tv_plus",
+      "lang": "sk",
+      "xmltv_id": "ducktvPLUS.sk@SD",
+      "name": "Duck TV Plus",
+      "match": "manual"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "ducktv+plus",
+      "lang": "cs",
+      "xmltv_id": "ducktvPLUS.sk@SD",
+      "name": "ducktv plus",
+      "match": "exact"
+    },
+    {
+      "site": "epg.iptvx.one",
+      "site_id": "ducktv-plus",
+      "lang": "ru",
+      "xmltv_id": "ducktvPLUS.sk@SD",
+      "name": "ducktv plus",
+      "match": "exact"
+    }
+  ],
+  "OckoBlack.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "727",
+      "lang": "cs",
+      "xmltv_id": "OckoBlack.cz@SD",
+      "name": "Óčko Black HD",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "%D3%E8ko+Black",
+      "lang": "cs",
+      "xmltv_id": "OckoBlack.cz@SD",
+      "name": "ko Black",
+      "match": "exact"
+    },
+    {
+      "site": "epg.iptvx.one",
+      "site_id": "ocko-black-cz",
+      "lang": "ru",
+      "xmltv_id": "OckoBlack.cz@SD",
+      "name": "Óčko Black",
+      "match": "exact"
+    }
+  ],
+  "Ocko.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "19",
+      "lang": "cs",
+      "xmltv_id": "Ocko.cz@SD",
+      "name": "ÓČKO",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "%D3%E8ko",
+      "lang": "cs",
+      "xmltv_id": "Ocko.cz@SD",
+      "name": "ko",
+      "match": "exact"
+    },
+    {
+      "site": "epg.iptvx.one",
+      "site_id": "ocko-cz",
+      "lang": "ru",
+      "xmltv_id": "Ocko.cz@SD",
+      "name": "Óčko",
+      "match": "exact"
+    }
+  ],
+  "OckoExpres.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "371",
+      "lang": "cs",
+      "xmltv_id": "OckoExpres.cz@SD",
+      "name": "ÓČKO EXPRES",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "%D3%E8ko+Expres",
+      "lang": "cs",
+      "xmltv_id": "OckoExpres.cz@SD",
+      "name": "ko Expres",
+      "match": "exact"
+    },
+    {
+      "site": "epg.iptvx.one",
+      "site_id": "ocko-expres-cz",
+      "lang": "ru",
+      "xmltv_id": "OckoExpres.cz@SD",
+      "name": "Óčko Expres",
+      "match": "exact"
+    }
+  ],
+  "OckoStar.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "352",
+      "lang": "cs",
+      "xmltv_id": "OckoStar.cz@SD",
+      "name": "ÓČKO STAR",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "%D3%E8ko+Star",
+      "lang": "cs",
+      "xmltv_id": "OckoStar.cz@SD",
+      "name": "ko Star",
+      "match": "exact"
+    },
+    {
+      "site": "epg.iptvx.one",
+      "site_id": "ocko-star-cz",
+      "lang": "ru",
+      "xmltv_id": "OckoStar.cz@SD",
+      "name": "Óčko Star",
+      "match": "exact"
+    }
+  ],
+  "Jednotka.sk@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "181",
+      "lang": "sk",
+      "xmltv_id": "Jednotka.sk@SD",
+      "name": "ST1",
+      "match": "exact"
+    },
+    {
+      "site": "webtv.sk",
+      "site_id": "stv_1",
+      "lang": "sk",
+      "xmltv_id": "Jednotka.sk@SD",
+      "name": "Jednotka",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10001",
+      "lang": "sk",
+      "xmltv_id": "Jednotka.sk@SD",
+      "name": "Jednotka HD",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "STV1",
+      "lang": "cs",
+      "xmltv_id": "Jednotka.sk@SD",
+      "name": "STV1",
+      "match": "exact"
+    }
+  ],
+  "Dvojka.sk@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "180",
+      "lang": "sk",
+      "xmltv_id": "Dvojka.sk@SD",
+      "name": "ST2",
+      "match": "exact"
+    },
+    {
+      "site": "webtv.sk",
+      "site_id": "stv_2",
+      "lang": "sk",
+      "xmltv_id": "Dvojka.sk@SD",
+      "name": "Dvojka",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10002",
+      "lang": "sk",
+      "xmltv_id": "Dvojka.sk@SD",
+      "name": "Dvojka HD",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "STV2",
+      "lang": "cs",
+      "xmltv_id": "Dvojka.sk@SD",
+      "name": "STV2",
+      "match": "exact"
+    }
+  ],
+  "TA3.sk@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "192",
+      "lang": "sk",
+      "xmltv_id": "TA3.sk@SD",
+      "name": "TA3",
+      "match": "exact"
+    },
+    {
+      "site": "webtv.sk",
+      "site_id": "ta_3",
+      "lang": "sk",
+      "xmltv_id": "TA3.sk@SD",
+      "name": "TA3",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10012",
+      "lang": "sk",
+      "xmltv_id": "TA3.sk@SD",
+      "name": "TA3 HD",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "TA3",
+      "lang": "cs",
+      "xmltv_id": "TA3.sk@SD",
+      "name": "TA3",
+      "match": "exact"
+    }
+  ],
+  "TVLux.sk@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "304",
+      "lang": "sk",
+      "xmltv_id": "TVLux.sk@SD",
+      "name": "TV Lux",
+      "match": "exact"
+    },
+    {
+      "site": "webtv.sk",
+      "site_id": "lux",
+      "lang": "sk",
+      "xmltv_id": "TVLux.sk@SD",
+      "name": "TV LUX",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10013",
+      "lang": "sk",
+      "xmltv_id": "TVLux.sk@SD",
+      "name": "TV LUX HD",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Lux",
+      "lang": "cs",
+      "xmltv_id": "TVLux.sk@SD",
+      "name": "Lux",
+      "match": "exact"
+    }
+  ],
+  "TV8.sk@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "268",
+      "lang": "sk",
+      "xmltv_id": "TV8.sk@SD",
+      "name": "TV 8",
+      "match": "exact"
+    },
+    {
+      "site": "webtv.sk",
+      "site_id": "tv_8",
+      "lang": "sk",
+      "xmltv_id": "TV8.sk@SD",
+      "name": "TV8",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10015",
+      "lang": "sk",
+      "xmltv_id": "TV8.sk@SD",
+      "name": "TV8 HD",
+      "match": "exact"
+    }
+  ],
+  "Senzi.sk@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "364",
+      "lang": "sk",
+      "xmltv_id": "Senzi.sk@SD",
+      "name": "Senzi",
+      "match": "exact"
+    },
+    {
+      "site": "webtv.sk",
+      "site_id": "senzi",
+      "lang": "sk",
+      "xmltv_id": "Senzi.sk@SD",
+      "name": "Senzi",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10016",
+      "lang": "sk",
+      "xmltv_id": "Senzi.sk@SD",
+      "name": "SENZI HD",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "SENZI",
+      "lang": "cs",
+      "xmltv_id": "Senzi.sk@SD",
+      "name": "SENZI",
+      "match": "exact"
+    }
+  ],
+  "CTDecko.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "357",
+      "lang": "cs",
+      "xmltv_id": "CTDecko.cz@SD",
+      "name": "ČT :D",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "%C8T+%3AD",
+      "lang": "cs",
+      "xmltv_id": "CTDecko.cz@SD",
+      "name": "T :D",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10020",
+      "lang": "sk",
+      "xmltv_id": "CTDecko.cz@SD",
+      "name": "CT D HD / CT art HD",
+      "match": "manual"
+    }
+  ],
+  "TelevizeSeznam.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "606",
+      "lang": "cs",
+      "xmltv_id": "TelevizeSeznam.cz@SD",
+      "name": "Televize Seznam",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Seznam.cz+TV",
+      "lang": "cs",
+      "xmltv_id": "TelevizeSeznam.cz@SD",
+      "name": "Seznam.cz TV",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10025",
+      "lang": "cs",
+      "xmltv_id": "TelevizeSeznam.cz@SD",
+      "name": "Seznam.cz TV HD",
+      "match": "exact"
+    }
+  ],
+  "CNNPrimaNews.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "818",
+      "lang": "cs",
+      "xmltv_id": "CNNPrimaNews.cz@SD",
+      "name": "CNN Prim NEWS",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "CNN+Prima+News",
+      "lang": "cs",
+      "xmltv_id": "CNNPrimaNews.cz@SD",
+      "name": "CNN Prima News",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10026",
+      "lang": "sk",
+      "xmltv_id": "CNNPrimaNews.cz@SD",
+      "name": "CNN Prima News HD",
+      "match": "exact"
+    }
+  ],
+  "PrimaKrimi.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "608",
+      "lang": "cs",
+      "xmltv_id": "PrimaKrimi.cz@SD",
+      "name": "Prim KRIMI",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Prima+Krimi",
+      "lang": "cs",
+      "xmltv_id": "PrimaKrimi.cz@SD",
+      "name": "Prima Krimi",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10027",
+      "lang": "cs",
+      "xmltv_id": "PrimaKrimi.cz@SD",
+      "name": "Prima KRIMI HD",
+      "match": "exact"
+    }
+  ],
+  "PrimaMax.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "474",
+      "lang": "cs",
+      "xmltv_id": "PrimaMax.cz@SD",
+      "name": "Prima MAX",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Prima+MAX",
+      "lang": "cs",
+      "xmltv_id": "PrimaMax.cz@SD",
+      "name": "Prima MAX",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10028",
+      "lang": "cs",
+      "xmltv_id": "PrimaMax.cz@SD",
+      "name": "Prima MAX HD",
+      "match": "exact"
+    }
+  ],
+  "PrimaCool.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "92",
+      "lang": "cs",
+      "xmltv_id": "PrimaCool.cz@SD",
+      "name": "Prima COOL",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Prima+Cool",
+      "lang": "cs",
+      "xmltv_id": "PrimaCool.cz@SD",
+      "name": "Prima Cool",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10029",
+      "lang": "cs",
+      "xmltv_id": "PrimaCool.cz@SD",
+      "name": "Prima COOL HD",
+      "match": "exact"
+    }
+  ],
+  "PrimaLove.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "226",
+      "lang": "cs",
+      "xmltv_id": "PrimaLove.cz@SD",
+      "name": "Prim LOVE",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Prima+LOVE",
+      "lang": "cs",
+      "xmltv_id": "PrimaLove.cz@SD",
+      "name": "Prima LOVE",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10030",
+      "lang": "cs",
+      "xmltv_id": "PrimaLove.cz@SD",
+      "name": "Prima love HD",
+      "match": "exact"
+    }
+  ],
+  "PrimaZoom.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "333",
+      "lang": "cs",
+      "xmltv_id": "PrimaZoom.cz@SD",
+      "name": "Prima ZOOM",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Prima+ZOOM",
+      "lang": "cs",
+      "xmltv_id": "PrimaZoom.cz@SD",
+      "name": "Prima ZOOM",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10031",
+      "lang": "cs",
+      "xmltv_id": "PrimaZoom.cz@SD",
+      "name": "Prima ZOOM HD",
+      "match": "exact"
+    }
+  ],
+  "TVBarrandov.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "89",
+      "lang": "cs",
+      "xmltv_id": "TVBarrandov.cz@SD",
+      "name": "TV Barrandov",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Barrandov",
+      "lang": "cs",
+      "xmltv_id": "TVBarrandov.cz@SD",
+      "name": "Barrandov",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10032",
+      "lang": "cs",
+      "xmltv_id": "TVBarrandov.cz@SD",
+      "name": "Barrandov TV HD",
+      "match": "exact"
+    }
+  ],
+  "BarrandovKrimi.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "455",
+      "lang": "cs",
+      "xmltv_id": "BarrandovKrimi.cz@SD",
+      "name": "Barrandov Krimi",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Barrandov+Krimi",
+      "lang": "cs",
+      "xmltv_id": "BarrandovKrimi.cz@SD",
+      "name": "Barrandov Krimi",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10033",
+      "lang": "sk",
+      "xmltv_id": "BarrandovKrimi.cz@SD",
+      "name": "Barrandov Krimi HD",
+      "match": "exact"
+    }
+  ],
+  "KinoBarrandov.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "454",
+      "lang": "cs",
+      "xmltv_id": "KinoBarrandov.cz@SD",
+      "name": "Kino Barrandov",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Kino+Barrandov",
+      "lang": "cs",
+      "xmltv_id": "KinoBarrandov.cz@SD",
+      "name": "Kino Barrandov",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10034",
+      "lang": "sk",
+      "xmltv_id": "KinoBarrandov.cz@SD",
+      "name": "Kino Barrandov HD",
+      "match": "exact"
+    }
+  ],
+  "TVNoe.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "75",
+      "lang": "cs",
+      "xmltv_id": "TVNoe.cz@SD",
+      "name": "TV Noe",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Noe",
+      "lang": "cs",
+      "xmltv_id": "TVNoe.cz@SD",
+      "name": "Noe",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10035",
+      "lang": "cs",
+      "xmltv_id": "TVNoe.cz@SD",
+      "name": "Noe TV HD",
+      "match": "exact"
+    }
+  ],
+  "MnauTV.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "568",
+      "lang": "cs",
+      "xmltv_id": "MnauTV.cz@SD",
+      "name": "Mňau TV",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "M%F2au+TV",
+      "lang": "cs",
+      "xmltv_id": "MnauTV.cz@SD",
+      "name": "Mau TV",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10037",
+      "lang": "sk",
+      "xmltv_id": "MnauTV.cz@SD",
+      "name": "Mnau TV HD",
+      "match": "exact"
+    }
+  ],
+  "TVRaj.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "tv_raj",
+      "lang": "sk",
+      "xmltv_id": "TVRaj.sk@SD",
+      "name": "TV RAJ",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10038",
+      "lang": "sk",
+      "xmltv_id": "TVRaj.sk@SD",
+      "name": "TV Raj HD",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "TV+RAJ",
+      "lang": "cs",
+      "xmltv_id": "TVRaj.sk@SD",
+      "name": "TV RAJ",
+      "match": "exact"
+    }
+  ],
+  "TVRuzinov.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "tv_ruzinov",
+      "lang": "sk",
+      "xmltv_id": "TVRuzinov.sk@SD",
+      "name": "TV Ružinov",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10039",
+      "lang": "sk",
+      "xmltv_id": "TVRuzinov.sk@SD",
+      "name": "TV Ruzinov HD",
+      "match": "exact"
+    }
+  ],
+  "FilmPlus.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "63",
+      "lang": "cs",
+      "xmltv_id": "FilmPlus.cz@SD",
+      "name": "Film+",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Film%2B",
+      "lang": "cs",
+      "xmltv_id": "FilmPlus.cz@SD",
+      "name": "Film+",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10043",
+      "lang": "sk",
+      "xmltv_id": "FilmPlus.cz@SD",
+      "name": "Film+ CZ HD",
+      "match": "exact"
+    }
+  ],
+  "InvestigationDiscovery.cz@SD": [
+    {
+      "site": "horizon.tv",
+      "site_id": "10055",
+      "lang": "sk",
+      "xmltv_id": "InvestigationDiscovery.cz@SD",
+      "name": "ID HD",
+      "match": "manual"
+    }
+  ],
+  "History.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "125",
+      "lang": "cs",
+      "xmltv_id": "History.cz@SD",
+      "name": "History Channel",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "History+Channel",
+      "lang": "cs",
+      "xmltv_id": "History.cz@SD",
+      "name": "History Channel",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10057",
+      "lang": "cs",
+      "xmltv_id": "History.cz@SD",
+      "name": "History HD",
+      "match": "exact"
+    }
+  ],
+  "NationalGeographic.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "21",
+      "lang": "cs",
+      "xmltv_id": "NationalGeographic.cz@SD",
+      "name": "National Geographic",
+      "match": "exact"
+    },
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "214",
+      "lang": "cs",
+      "xmltv_id": "NationalGeographic.cz@SD",
+      "name": "National Geographic HD",
+      "match": "manual"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "National+Geographic+HD",
+      "lang": "cs",
+      "xmltv_id": "NationalGeographic.cz@SD",
+      "name": "National Geographic HD",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10058",
+      "lang": "cs",
+      "xmltv_id": "NationalGeographic.cz@SD",
+      "name": "National Geographic HD",
+      "match": "exact"
+    }
+  ],
+  "NationalGeographicWild.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "82",
+      "lang": "cs",
+      "xmltv_id": "NationalGeographicWild.cz@SD",
+      "name": "National Geographic Wild",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "National+Geographic+Wild",
+      "lang": "cs",
+      "xmltv_id": "NationalGeographicWild.cz@SD",
+      "name": "National Geographic Wild",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10059",
+      "lang": "cs",
+      "xmltv_id": "NationalGeographicWild.cz@SD",
+      "name": "Nat Geo Wild HD",
+      "match": "exact"
+    }
+  ],
+  "Spektrum.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "10",
+      "lang": "cs",
+      "xmltv_id": "Spektrum.cz@SD",
+      "name": "Spektrum",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Spektrum",
+      "lang": "cs",
+      "xmltv_id": "Spektrum.cz@SD",
+      "name": "Spektrum",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10060",
+      "lang": "sk",
+      "xmltv_id": "Spektrum.cz@SD",
+      "name": "Spektrum HD",
+      "match": "exact"
+    }
+  ],
+  "TLC.cz@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "tlc",
+      "lang": "sk",
+      "xmltv_id": "TLC.cz@SD",
+      "name": "TLC",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10062",
+      "lang": "sk",
+      "xmltv_id": "TLC.cz@SD",
+      "name": "TLC HD",
+      "match": "manual"
+    }
+  ],
+  "TVPaprika.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "29",
+      "lang": "cs",
+      "xmltv_id": "TVPaprika.cz@SD",
+      "name": "TV Paprika",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Paprika",
+      "lang": "cs",
+      "xmltv_id": "TVPaprika.cz@SD",
+      "name": "Paprika",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10063",
+      "lang": "cs",
+      "xmltv_id": "TVPaprika.cz@SD",
+      "name": "TV Paprika HD",
+      "match": "exact"
+    }
+  ],
+  "ViasatExplore.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "13",
+      "lang": "cs",
+      "xmltv_id": "ViasatExplore.cz@SD",
+      "name": "Viasat Explorer",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Viasat+Explore",
+      "lang": "cs",
+      "xmltv_id": "ViasatExplore.cz@SD",
+      "name": "Viasat Explore",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10065",
+      "lang": "cs",
+      "xmltv_id": "ViasatExplore.cz@SD",
+      "name": "Viasat Explore HD",
+      "match": "exact"
+    }
+  ],
+  "ViasatHistory.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "14",
+      "lang": "cs",
+      "xmltv_id": "ViasatHistory.cz@SD",
+      "name": "Viasat History",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Viasat+History",
+      "lang": "cs",
+      "xmltv_id": "ViasatHistory.cz@SD",
+      "name": "Viasat History",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10066",
+      "lang": "cs",
+      "xmltv_id": "ViasatHistory.cz@SD",
+      "name": "Viasat History HD",
+      "match": "exact"
+    }
+  ],
+  "ViasatNature.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "207",
+      "lang": "cs",
+      "xmltv_id": "ViasatNature.cz@SD",
+      "name": "Viasat Nature",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Viasat+Nature",
+      "lang": "cs",
+      "xmltv_id": "ViasatNature.cz@SD",
+      "name": "Viasat Nature",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10067",
+      "lang": "cs",
+      "xmltv_id": "ViasatNature.cz@SD",
+      "name": "Viasat Nature HD",
+      "match": "exact"
+    }
+  ],
+  "Sport1.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "61",
+      "lang": "cs",
+      "xmltv_id": "Sport1.cz@SD",
+      "name": "Sport 1",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Sport1",
+      "lang": "cs",
+      "xmltv_id": "Sport1.cz@SD",
+      "name": "Sport1",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10074",
+      "lang": "sk",
+      "xmltv_id": "Sport1.cz@SD",
+      "name": "Sport 1 HD",
+      "match": "exact"
+    }
+  ],
+  "Sport1.cz@HD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "61",
+      "lang": "cs",
+      "xmltv_id": "Sport1.cz@HD",
+      "name": "Sport 1",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Sport1",
+      "lang": "cs",
+      "xmltv_id": "Sport1.cz@HD",
+      "name": "Sport1",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10074",
+      "lang": "sk",
+      "xmltv_id": "Sport1.cz@HD",
+      "name": "Sport 1 HD",
+      "match": "HD/SD alias"
+    }
+  ],
+  "Sport2.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "93",
+      "lang": "cs",
+      "xmltv_id": "Sport2.cz@SD",
+      "name": "Sport 2",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Sport2",
+      "lang": "cs",
+      "xmltv_id": "Sport2.cz@SD",
+      "name": "Sport2",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10075",
+      "lang": "sk",
+      "xmltv_id": "Sport2.cz@SD",
+      "name": "Sport 2 HD",
+      "match": "exact"
+    }
+  ],
+  "Sport2.cz@HD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "93",
+      "lang": "cs",
+      "xmltv_id": "Sport2.cz@HD",
+      "name": "Sport 2",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Sport2",
+      "lang": "cs",
+      "xmltv_id": "Sport2.cz@HD",
+      "name": "Sport2",
+      "match": "HD/SD alias"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10075",
+      "lang": "sk",
+      "xmltv_id": "Sport2.cz@HD",
+      "name": "Sport 2 HD",
+      "match": "HD/SD alias"
+    }
+  ],
+  "GolfChannel.cz@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "golf_channel",
+      "lang": "sk",
+      "xmltv_id": "GolfChannel.cz@SD",
+      "name": "Golf Channel",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10078",
+      "lang": "sk",
+      "xmltv_id": "GolfChannel.cz@SD",
+      "name": "Golf Channel HD",
+      "match": "manual"
+    }
+  ],
+  "CTSport.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "18",
+      "lang": "cs",
+      "xmltv_id": "CTSport.cz@SD",
+      "name": "ČT sport",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "%C8T4+Sport",
+      "lang": "cs",
+      "xmltv_id": "CTSport.cz@SD",
+      "name": "T4 Sport",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10082",
+      "lang": "cs",
+      "xmltv_id": "CTSport.cz@SD",
+      "name": "CT sport HD",
+      "match": "exact"
+    }
+  ],
+  "MinimaxCEE.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "32",
+      "lang": "cs",
+      "xmltv_id": "MinimaxCEE.cz@SD",
+      "name": "Minimax",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Minimax",
+      "lang": "cs",
+      "xmltv_id": "MinimaxCEE.cz@SD",
+      "name": "Minimax",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10085",
+      "lang": "sk",
+      "xmltv_id": "MinimaxCEE.cz@SD",
+      "name": "Minimax",
+      "match": "exact"
+    },
+    {
+      "site": "tv2go.t-2.net",
+      "site_id": "1000262",
+      "lang": "sl",
+      "xmltv_id": "MinimaxCEE.cz@SD",
+      "name": "Minimax",
+      "match": "exact"
+    },
+    {
+      "site": "maxtvgo.mk",
+      "site_id": "43",
+      "lang": "mk",
+      "xmltv_id": "MinimaxCEE.cz@SD",
+      "name": "Minimax",
+      "match": "exact"
+    },
+    {
+      "site": "tvprofil.com",
+      "site_id": "ba/tvprogram#minimax",
+      "lang": "hr",
+      "xmltv_id": "MinimaxCEE.cz@SD",
+      "name": "Minimax",
+      "match": "exact"
+    },
+    {
+      "site": "programetv.ro",
+      "site_id": "minimax",
+      "lang": "ro",
+      "xmltv_id": "MinimaxCEE.cz@SD",
+      "name": "Minimax",
+      "match": "exact"
+    }
+  ],
+  "DisneyChannel.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "31",
+      "lang": "cs",
+      "xmltv_id": "DisneyChannel.cz@SD",
+      "name": "Disney Channel",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Disney+Channel",
+      "lang": "cs",
+      "xmltv_id": "DisneyChannel.cz@SD",
+      "name": "Disney Channel",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10086",
+      "lang": "sk",
+      "xmltv_id": "DisneyChannel.cz@SD",
+      "name": "Disney Channel",
+      "match": "exact"
+    }
+  ],
+  "Nickelodeon.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "624",
+      "lang": "cs",
+      "xmltv_id": "Nickelodeon.cz@SD",
+      "name": "Nickelodeon",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Nickelodeon",
+      "lang": "cs",
+      "xmltv_id": "Nickelodeon.cz@SD",
+      "name": "Nickelodeon",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10088",
+      "lang": "sk",
+      "xmltv_id": "Nickelodeon.cz@SD",
+      "name": "Nickelodeon",
+      "match": "exact"
+    }
+  ],
+  "NickJr.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "622",
+      "lang": "cs",
+      "xmltv_id": "NickJr.cz@SD",
+      "name": "Nick Jr. Czech",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Nick+Jr.",
+      "lang": "cs",
+      "xmltv_id": "NickJr.cz@SD",
+      "name": "Nick Jr.",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10089",
+      "lang": "sk",
+      "xmltv_id": "NickJr.cz@SD",
+      "name": "Nick Jr.",
+      "match": "exact"
+    }
+  ],
+  "Nicktoons.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "759",
+      "lang": "cs",
+      "xmltv_id": "Nicktoons.cz@SD",
+      "name": "Nicktoons",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Nicktoons",
+      "lang": "cs",
+      "xmltv_id": "Nicktoons.cz@SD",
+      "name": "Nicktoons",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10090",
+      "lang": "cs",
+      "xmltv_id": "Nicktoons.cz@SD",
+      "name": "NickToons",
+      "match": "exact"
+    }
+  ],
+  "RetroMusicTV.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "206",
+      "lang": "cs",
+      "xmltv_id": "RetroMusicTV.cz@SD",
+      "name": "Retro",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Retro+Music",
+      "lang": "cs",
+      "xmltv_id": "RetroMusicTV.cz@SD",
+      "name": "Retro Music",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10098",
+      "lang": "cs",
+      "xmltv_id": "RetroMusicTV.cz@SD",
+      "name": "Retro Music TV",
+      "match": "exact"
+    }
+  ],
+  "SlagerOriginal.cz@SD": [
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "%8Al%E1gr+Origin%E1l",
+      "lang": "cs",
+      "xmltv_id": "SlagerOriginal.cz@SD",
+      "name": "lgr Originl",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10101",
+      "lang": "sk",
+      "xmltv_id": "SlagerOriginal.cz@SD",
+      "name": "Slager original HD",
+      "match": "exact"
+    }
+  ],
+  "SlagerMuzika.cz@SD": [
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "%8Al%E1gr+Muzika",
+      "lang": "cs",
+      "xmltv_id": "SlagerMuzika.cz@SD",
+      "name": "lgr Muzika",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10102",
+      "lang": "sk",
+      "xmltv_id": "SlagerMuzika.cz@SD",
+      "name": "Slager muzika HD",
+      "match": "exact"
+    }
+  ],
+  "TVRomana.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "tv_romana",
+      "lang": "sk",
+      "xmltv_id": "TVRomana.sk@SD",
+      "name": "TV Romana",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10184",
+      "lang": "sk",
+      "xmltv_id": "TVRomana.sk@SD",
+      "name": "TV Romana HD",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Romana",
+      "lang": "cs",
+      "xmltv_id": "TVRomana.sk@SD",
+      "name": "Romana",
+      "match": "exact"
+    }
+  ],
+  "Sport.sk@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "928",
+      "lang": "sk",
+      "xmltv_id": "Sport.sk@SD",
+      "name": "RTVS Šport",
+      "match": "exact"
+    },
+    {
+      "site": "webtv.sk",
+      "site_id": "stv_sport",
+      "lang": "sk",
+      "xmltv_id": "Sport.sk@SD",
+      "name": ":Šport",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10186",
+      "lang": "sk",
+      "xmltv_id": "Sport.sk@SD",
+      "name": "RTVS Sport HD",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "RTVS+%8Aport",
+      "lang": "cs",
+      "xmltv_id": "Sport.sk@SD",
+      "name": "RTVS port",
+      "match": "exact"
+    }
+  ],
+  "24.sk@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "1016",
+      "lang": "sk",
+      "xmltv_id": "24.sk@SD",
+      "name": "ST24",
+      "match": "manual"
+    },
+    {
+      "site": "webtv.sk",
+      "site_id": "stv_3",
+      "lang": "sk",
+      "xmltv_id": "24.sk@SD",
+      "name": ":24",
+      "match": "manual"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "RTVS+24",
+      "lang": "sk",
+      "xmltv_id": "24.sk@SD",
+      "name": "RTVS 24",
+      "match": "exact"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10193",
+      "lang": "sk",
+      "xmltv_id": "24.sk@SD",
+      "name": "RTVS 24 HD",
+      "match": "exact"
+    },
+    {
+      "site": "tv.blue.ch",
+      "site_id": "2059",
+      "lang": "sl",
+      "xmltv_id": "24.sk@SD",
+      "name": "RTVS 24",
+      "match": "exact"
+    }
+  ],
+  "TurboTV.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "turbo_tv",
+      "lang": "sk",
+      "xmltv_id": "TurboTV.sk@SD",
+      "name": "Turbo TV",
+      "match": "manual"
+    },
+    {
+      "site": "horizon.tv",
+      "site_id": "10195",
+      "lang": "sk",
+      "xmltv_id": "TurboTV.sk@SD",
+      "name": "TurboTV HD",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Turbo+TV",
+      "lang": "cs",
+      "xmltv_id": "TurboTV.sk@SD",
+      "name": "Turbo TV",
+      "match": "exact"
+    }
+  ],
+  "AnimalPlanet.cz@SD": [
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Animal+Planet",
+      "lang": "cs",
+      "xmltv_id": "AnimalPlanet.cz@SD",
+      "name": "Animal Planet",
+      "match": "manual"
+    }
+  ],
+  "ArenaSport1.sk@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "344",
+      "lang": "sk",
+      "xmltv_id": "ArenaSport1.sk@SD",
+      "name": "Arena Sport 1",
+      "match": "exact"
+    },
+    {
+      "site": "webtv.sk",
+      "site_id": "arena_sport_1",
+      "lang": "sk",
+      "xmltv_id": "ArenaSport1.sk@SD",
+      "name": "Arena Sport 1",
+      "match": "manual"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Arena+Sport+1",
+      "lang": "sk",
+      "xmltv_id": "ArenaSport1.sk@SD",
+      "name": "Arena Sport 1",
+      "match": "exact"
+    }
+  ],
+  "ArenaSport2.sk@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "379",
+      "lang": "sk",
+      "xmltv_id": "ArenaSport2.sk@SD",
+      "name": "Arena Sport 2",
+      "match": "exact"
+    },
+    {
+      "site": "webtv.sk",
+      "site_id": "arena_sport_2",
+      "lang": "sk",
+      "xmltv_id": "ArenaSport2.sk@SD",
+      "name": "Arena Sport 2",
+      "match": "manual"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Arena+Sport+2",
+      "lang": "sk",
+      "xmltv_id": "ArenaSport2.sk@SD",
+      "name": "Arena Sport 2",
+      "match": "exact"
+    }
+  ],
+  "TVCentral.sk@SD": [
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "CETV",
+      "lang": "cs",
+      "xmltv_id": "TVCentral.sk@SD",
+      "name": "CETV",
+      "match": "exact"
+    }
+  ],
+  "DiscoveryChannel.cz@SD": [
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Discovery+Channel",
+      "lang": "cs",
+      "xmltv_id": "DiscoveryChannel.cz@SD",
+      "name": "Discovery Channel",
+      "match": "manual"
+    }
+  ],
+  "DisneyJunior.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "355",
+      "lang": "en",
+      "xmltv_id": "DisneyJunior.cz@SD",
+      "name": "Disney Junior",
+      "match": "exact"
+    },
+    {
+      "site": "webtv.sk",
+      "site_id": "disney_junior",
+      "lang": "sk",
+      "xmltv_id": "DisneyJunior.cz@SD",
+      "name": "Disney Junior",
+      "match": "manual"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Disney+Junior",
+      "lang": "en",
+      "xmltv_id": "DisneyJunior.cz@SD",
+      "name": "Disney Junior",
+      "match": "exact"
+    }
+  ],
+  "DVTVExtra.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "1133",
+      "lang": "cs",
+      "xmltv_id": "DVTVExtra.cz@SD",
+      "name": "DVTV Extra",
+      "match": "manual"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "DVTV+Extra",
+      "lang": "cs",
+      "xmltv_id": "DVTVExtra.cz@SD",
+      "name": "DVTV Extra",
+      "match": "manual"
+    }
+  ],
+  "HAHATV.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "coronavirus_info_tv",
+      "lang": "sk",
+      "xmltv_id": "HAHATV.sk@SD",
+      "name": "HaHa TV",
+      "match": "manual"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "HaHa+TV",
+      "lang": "cs",
+      "xmltv_id": "HAHATV.sk@SD",
+      "name": "HaHa TV",
+      "match": "exact"
+    }
+  ],
+  "Prima.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "4",
+      "lang": "cs",
+      "xmltv_id": "Prima.cz@SD",
+      "name": "Prima",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Prima",
+      "lang": "cs",
+      "xmltv_id": "Prima.cz@SD",
+      "name": "Prima",
+      "match": "exact"
+    }
+  ],
+  "PrimaShow.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "923",
+      "lang": "cs",
+      "xmltv_id": "PrimaShow.cz@SD",
+      "name": "Prim SHOW",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Prima+Show",
+      "lang": "cs",
+      "xmltv_id": "PrimaShow.cz@SD",
+      "name": "Prima Show",
+      "match": "exact"
+    }
+  ],
+  "PrimaStar.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "897",
+      "lang": "cs",
+      "xmltv_id": "PrimaStar.cz@SD",
+      "name": "Prima STAR",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Prima+Star",
+      "lang": "cs",
+      "xmltv_id": "PrimaStar.cz@SD",
+      "name": "Prima Star",
+      "match": "exact"
+    }
+  ],
+  "RTMPlus.cz@SD": [
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "RTM+plus+Liberecko",
+      "lang": "cs",
+      "xmltv_id": "RTMPlus.cz@SD",
+      "name": "RTM plus Liberecko",
+      "match": "manual"
+    }
+  ],
+  "TVSeverka.sk@SD": [
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Severka",
+      "lang": "cs",
+      "xmltv_id": "TVSeverka.sk@SD",
+      "name": "Severka",
+      "match": "exact"
+    }
+  ],
+  "SpektrumHome.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "30",
+      "lang": "cs",
+      "xmltv_id": "SpektrumHome.cz@SD",
+      "name": "Spektrum Home",
+      "match": "exact"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Spektrum+Home",
+      "lang": "cs",
+      "xmltv_id": "SpektrumHome.cz@SD",
+      "name": "Spektrum Home",
+      "match": "exact"
+    }
+  ],
+  "SportyTV.cz@SD": [
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Sporty+TV",
+      "lang": "cs",
+      "xmltv_id": "SportyTV.cz@SD",
+      "name": "Sporty TV",
+      "match": "manual"
+    }
+  ],
+  "TVDK.sk@SD": [
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Telev%EDzia+Doln%FD+Kub%EDn",
+      "lang": "cs",
+      "xmltv_id": "TVDK.sk@SD",
+      "name": "Televzia Doln Kubn",
+      "match": "exact"
+    }
+  ],
+  "TVBrno1.cz@SD": [
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "TV+Brno+1",
+      "lang": "cs",
+      "xmltv_id": "TVBrno1.cz@SD",
+      "name": "TV Brno 1",
+      "match": "manual"
+    }
+  ],
+  "TVPovazie.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "tv_povazie",
+      "lang": "sk",
+      "xmltv_id": "TVPovazie.sk@SD",
+      "name": "TV Považie",
+      "match": "manual"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "TV+Pova%9Eie",
+      "lang": "cs",
+      "xmltv_id": "TVPovazie.sk@SD",
+      "name": "TV Povaie",
+      "match": "exact"
+    }
+  ],
+  "TVT.sk@SD": [
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "TVT",
+      "lang": "cs",
+      "xmltv_id": "TVT.sk@SD",
+      "name": "TVT",
+      "match": "manual"
+    }
+  ],
+  "UTV.cz@SD": [
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "UTV",
+      "lang": "cs",
+      "xmltv_id": "UTV.cz@SD",
+      "name": "UTV",
+      "match": "manual"
+    }
+  ],
+  "TVVega.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "tv_vega",
+      "lang": "sk",
+      "xmltv_id": "TVVega.sk@SD",
+      "name": "Tv Vega",
+      "match": "manual"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Vega",
+      "lang": "cs",
+      "xmltv_id": "TVVega.sk@SD",
+      "name": "Vega",
+      "match": "exact"
+    }
+  ],
+  "WarnerTV.cz@SD": [
+    {
+      "site": "mujtvprogram.cz",
+      "site_id": "1089",
+      "lang": "cs",
+      "xmltv_id": "WarnerTV.cz@SD",
+      "name": "Warner TV",
+      "match": "manual"
+    },
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Warner+TV",
+      "lang": "cs",
+      "xmltv_id": "WarnerTV.cz@SD",
+      "name": "Warner TV",
+      "match": "manual"
+    }
+  ],
+  "YachtingTV.cz@SD": [
+    {
+      "site": "m.tv.sms.cz",
+      "site_id": "Yachting+TV",
+      "lang": "cs",
+      "xmltv_id": "YachtingTV.cz@SD",
+      "name": "Yachting TV",
+      "match": "manual"
+    }
+  ],
+  "Cinemax.cz@Czechia": [
+    {
+      "site": "webtv.sk",
+      "site_id": "cinemax",
+      "lang": "sk",
+      "xmltv_id": "Cinemax.cz@Czechia",
+      "name": "Cinemax",
+      "match": "manual"
+    }
+  ],
+  "Cinemax2.cz@Czechia": [
+    {
+      "site": "webtv.sk",
+      "site_id": "cinemax_2",
+      "lang": "sk",
+      "xmltv_id": "Cinemax2.cz@Czechia",
+      "name": "Cinemax 2",
+      "match": "manual"
+    }
+  ],
+  "FoodNetwork.cz@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "food_network",
+      "lang": "sk",
+      "xmltv_id": "FoodNetwork.cz@SD",
+      "name": "Food Network",
+      "match": "manual"
+    }
+  ],
+  "HBO.cz@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "hbo",
+      "lang": "sk",
+      "xmltv_id": "HBO.cz@SD",
+      "name": "HBO",
+      "match": "manual"
+    }
+  ],
+  "HBO2.cz@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "hbo_2",
+      "lang": "sk",
+      "xmltv_id": "HBO2.cz@SD",
+      "name": "HBO 2",
+      "match": "manual"
+    }
+  ],
+  "HBO3.cz@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "hbo_3",
+      "lang": "sk",
+      "xmltv_id": "HBO3.cz@SD",
+      "name": "HBO 3",
+      "match": "manual"
+    }
+  ],
+  "HGTV.cz@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "hgtv",
+      "lang": "sk",
+      "xmltv_id": "HGTV.cz@SD",
+      "name": "HGTV",
+      "match": "manual"
+    }
+  ],
+  "History2.cz@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "history_2",
+      "lang": "sk",
+      "xmltv_id": "History2.cz@SD",
+      "name": "History 2",
+      "match": "manual"
+    }
+  ],
+  "AntikInfoTV.sk@HD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "infokanal_tango",
+      "lang": "sk",
+      "xmltv_id": "AntikInfoTV.sk@HD",
+      "name": "Antik Info TV",
+      "match": "manual"
+    }
+  ],
+  "LifeTv.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "life_tv",
+      "lang": "sk",
+      "xmltv_id": "LifeTv.sk@SD",
+      "name": "Life TV",
+      "match": "manual"
+    }
+  ],
+  "TVLocAll.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "locall",
+      "lang": "sk",
+      "xmltv_id": "TVLocAll.sk@SD",
+      "name": "TV LocAll",
+      "match": "manual"
+    }
+  ],
+  "MarkizaPlus1.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "markiza_plus_jedna",
+      "lang": "sk",
+      "xmltv_id": "MarkizaPlus1.sk@SD",
+      "name": "Markíza +1",
+      "match": "manual"
+    }
+  ],
+  "TVMistral.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "mistral",
+      "lang": "sk",
+      "xmltv_id": "TVMistral.sk@SD",
+      "name": "TV Mistral",
+      "match": "manual"
+    }
+  ],
+  "TVNRSR.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "nrsr_tv",
+      "lang": "sk",
+      "xmltv_id": "TVNRSR.sk@SD",
+      "name": "tv NRSR",
+      "match": "manual"
+    }
+  ],
+  "PolarTV.cz@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "polar",
+      "lang": "sk",
+      "xmltv_id": "PolarTV.cz@SD",
+      "name": "Polar TV",
+      "match": "manual"
+    }
+  ],
+  "PrimaCoolSK.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "prima_cool_sk",
+      "lang": "sk",
+      "xmltv_id": "PrimaCoolSK.sk@SD",
+      "name": "Prima Cool SK",
+      "match": "manual"
+    }
+  ],
+  "PrimaKrimiSK.sk@HD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "prima_krimi_sk",
+      "lang": "sk",
+      "xmltv_id": "PrimaKrimiSK.sk@HD",
+      "name": "Prima Krimi SK",
+      "match": "manual"
+    }
+  ],
+  "PrimaloveSK.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "prima_love_sk",
+      "lang": "sk",
+      "xmltv_id": "PrimaloveSK.sk@SD",
+      "name": "Prima Love SK",
+      "match": "manual"
+    }
+  ],
+  "PrimaSK.sk@HD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "prima_plus_hd",
+      "lang": "sk",
+      "xmltv_id": "PrimaSK.sk@HD",
+      "name": "Prima SK",
+      "match": "manual"
+    }
+  ],
+  "RegioTV.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "regio_tv",
+      "lang": "sk",
+      "xmltv_id": "RegioTV.sk@SD",
+      "name": "Régió TV",
+      "match": "manual"
+    }
+  ],
+  "Sport1.sk@HD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "sport_1",
+      "lang": "sk",
+      "xmltv_id": "Sport1.sk@HD",
+      "name": "Sport 1",
+      "match": "manual"
+    }
+  ],
+  "Sport2.sk@HD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "sport_2",
+      "lang": "sk",
+      "xmltv_id": "Sport2.sk@HD",
+      "name": "Sport 2",
+      "match": "manual"
+    }
+  ],
+  "TravelChannel.cz@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "travel_channel_hd",
+      "lang": "sk",
+      "xmltv_id": "TravelChannel.cz@SD",
+      "name": "Travel Channel",
+      "match": "manual"
+    }
+  ],
+  "TV9.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "tv9",
+      "lang": "sk",
+      "xmltv_id": "TV9.sk@SD",
+      "name": "TV 9",
+      "match": "manual"
+    }
+  ],
+  "TVNitricka.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "tv_nitricka",
+      "lang": "sk",
+      "xmltv_id": "TVNitricka.sk@SD",
+      "name": "TV Nitrička",
+      "match": "manual"
+    }
+  ],
+  "TVPoprad.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "tv_poprad",
+      "lang": "sk",
+      "xmltv_id": "TVPoprad.sk@SD",
+      "name": "TV Poprad",
+      "match": "manual"
+    }
+  ],
+  "TVSen.sk@SD": [
+    {
+      "site": "webtv.sk",
+      "site_id": "tv_sen",
+      "lang": "sk",
+      "xmltv_id": "TVSen.sk@SD",
+      "name": "TV SEN",
+      "match": "manual"
+    }
+  ]
+}
