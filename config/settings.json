@@ -2,7 +2,7 @@
   "playlist": "https://iptv-org.github.io/iptv/index.m3u",
   "upstream_ref": "6fe6f2444bf5ad4950dd9128497187d09faa6e3b",
   "days": 3,
-  "min_coverage": 0.4,
+  "min_coverage": 0.2,
   "allow_other_language": false,
   "sources": [
     "mujtvprogram.cz",
@@ -12,6 +12,6 @@
     "programtv.onet.pl",
     "tv.blue.ch"
   ],
-  "approved_sources": "mujtvprogram.cz",
-  "public_approved_sources": "mujtvprogram.cz"
+"approved_sources": ["mujtvprogram.cz"],
+"public_approved_sources": ["mujtvprogram.cz"]
 }
