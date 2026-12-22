@@ -1,0 +1,65 @@
+name: SK-CZ EPG
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0,12 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: epg-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch pinned upstream
+        run: |
+          REF=$(python -c 'import json; print(json.load(open("config/settings.json"))["upstream_ref"])')
+          mkdir upstream
+          curl --fail --location --retry 2 "https://codeload.github.com/iptv-org/epg/tar.gz/$REF" | tar -xz --strip-components=1 -C upstream
+      - name: Test merger
+        run: python -m unittest discover -s tests -v
+      - name: Analyse current playlist
+        run: python scripts/epg.py plan --upstream upstream --output output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coverage-analysis
+          path: |
+            output/coverage.csv
+            output/sources.csv
+            output/candidates.json
+      - name: Install grabber
+        if: vars.PUBLISH_EPG == 'yes'
+        working-directory: upstream
+        run: npm ci --no-audit --no-fund
+      - name: Build authorised public guide
+        if: vars.PUBLISH_EPG == 'yes'
+        run: python scripts/epg.py build --upstream upstream --playlist output/input.m3u --output output --public
+      - name: Publish artifact
+        if: vars.PUBLISH_EPG == 'yes'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: output/public
+  deploy:
+    if: vars.PUBLISH_EPG == 'yes'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - id: deployment
+        uses: actions/deploy-pages@v4
