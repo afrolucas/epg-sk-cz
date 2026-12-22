@@ -12,6 +12,6 @@
     "programtv.onet.pl",
     "tv.blue.ch"
   ],
-  "approved_sources": [],
-  "public_approved_sources": []
+  "approved_sources": "mujtvprogram.cz",
+  "public_approved_sources": "mujtvprogram.cz"
 }
